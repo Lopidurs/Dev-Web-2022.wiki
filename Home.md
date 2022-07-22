@@ -1,24 +1,24 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [XX] - Projet Gabrielle Squelin
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Nathan Sancke | Lopidurs | [Lien US] | [Lien US] 
+Igor Vandervelden | [pseudo] | [Lien US] | [Lien US] 
+Grégory Falla | [pseudo] | [Lien US] | [Lien US] 
+Oscar Misson | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Site de présentation d'une couturière. Permet de faciliter la demande de devis pour des confections sur mesure ainsi que l'inscription à des cours de couture.
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Node.js
+* Frontend : React
+
 
 ## Site du projet
 
@@ -31,7 +31,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 * [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ... 
+
 
 # Organisation du groupe
 
