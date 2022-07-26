@@ -57,4 +57,4 @@ Dans GitHub Project nous avons créer:
 
 ## Autres outils
 
-
+- [Figma](https://www.figma.com/file/x7LI6aOaarlmKSVM3EpTge/Gabrielle-Squelin?node-id=0%3A1): un outils qui permet de faire des maquette du front-end facilement  
