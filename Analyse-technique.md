@@ -49,19 +49,43 @@ Exemples de ce qu'il ne faut pas faire :
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
+##1. Justification du choix du framework JS## 
 
-1. Justification du choix du framework JS
+Nous avons choisi *React* comme librairie/framework car il est simple d'utilisation, permet de facilement rajouter d'autres librairies si il y a besoins d'étoffé ses fonctionnalités et le framework sur lequel l'équipe avait le plus d'expérience.
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
+Pour le CSS nous avons décider d'intégrer React-Bootstrap qui nous permet d'intégrer pleins de composant stylisé Bootstrap et notamment le carrousel qui a été utilisé pour l'accueil. 
+
 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+├───public  
+└───src  
+    ├───assets  
+    ├───components  
+    ├───pages  
+    ├───styles  
+    └───tests
+Chaque dossier contient  se qu'on attends de lui:  
+- le dossier assets contient toutes les photos utilisé  
+- le dossier components, tous les composants  
+- le dossiers pages, toutes les pages  
+- le dossier styles, toutes les pages css  
+- le dossier tests, tous les tests du frontend  
 
+Toutes les pages (à l'exception de connexion et inscription) sont constitués de composants et ont leur propre feuilles css (en plus de la feuille index.css qui est responsable du style global).  
+ 
 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+![image](https://user-images.githubusercontent.com/62069633/181944479-29f2bbfe-32de-47d0-9273-202797daf023.png)
+![image](https://user-images.githubusercontent.com/62069633/181944625-902e12b3-f9ad-4bc3-affd-b38d5e6071c4.png)
+![image](https://user-images.githubusercontent.com/62069633/181944718-65221e6c-ce0f-412d-b0ef-aa749ccebdc5.png)
+![image](https://user-images.githubusercontent.com/62069633/181946192-2d5f97cf-fc7c-4d4f-8367-7655d3b3c744.png)
+![image](https://user-images.githubusercontent.com/62069633/181944981-4a6f7cc7-41a4-4f4a-a49a-95b1238b6f30.png)
+![image](https://user-images.githubusercontent.com/62069633/181945106-69220b2e-d1fa-4747-bbb9-230be7036ba6.png)
+
+L'entièreté du site est responsive et le style final est relativement proche de celui des maquettes même si plus épurer et plus claire.
+
 
 5.  Fonctionnement
 
