@@ -1,9 +1,7 @@
 # Architecture 
+![image](https://user-images.githubusercontent.com/62069633/181957720-1812cb1c-d83f-436e-8ff5-66c59257eed3.png)
 
-[Schéma représentant l'architecture de l'application Web]
-
-[Explication textuelle du schéma]
-
+React va, si besoin, discuter grâce à des POST et des GET avec Express JS qui fait le lien avec le backend: NodeJS. Ensuite Node ira récupérer, si besoin, des infos dans la base de donné et les renverra avec les autres infos qu'a besoin React.
 # Backend
 
 **[Technologie choisie]**
