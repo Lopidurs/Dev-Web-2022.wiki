@@ -47,15 +47,15 @@ Exemples de ce qu'il ne faut pas faire :
 
 # Frontend 
 
-##1. Justification du choix du framework JS## 
+## 1. Justification du choix du framework JS
 
 Nous avons choisi *React* comme librairie/framework car il est simple d'utilisation, permet de facilement rajouter d'autres librairies si il y a besoins d'étoffé ses fonctionnalités et le framework sur lequel l'équipe avait le plus d'expérience.
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 Pour le CSS nous avons décider d'intégrer React-Bootstrap qui nous permet d'intégrer pleins de composant stylisé Bootstrap et notamment le carrousel qui a été utilisé pour l'accueil. 
 
-3. Organisation du code
+## 3. Organisation du code
 
 ├───public  
 └───src  
@@ -73,7 +73,7 @@ Chaque dossier contient  se qu'on attends de lui:
 
 Toutes les pages (à l'exception de connexion et inscription) sont constitués de composants et ont leur propre feuilles css (en plus de la feuille index.css qui est responsable du style global).  
  
-4. Apparence
+## 4. Apparence
 
 ![image](https://user-images.githubusercontent.com/62069633/181944479-29f2bbfe-32de-47d0-9273-202797daf023.png)
 ![image](https://user-images.githubusercontent.com/62069633/181944625-902e12b3-f9ad-4bc3-affd-b38d5e6071c4.png)
@@ -85,6 +85,6 @@ Toutes les pages (à l'exception de connexion et inscription) sont constitués d
 L'entièreté du site est responsive et le style final est relativement proche de celui des maquettes même si plus épurer et plus claire.
 
 
-5.  Fonctionnement
+## 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
