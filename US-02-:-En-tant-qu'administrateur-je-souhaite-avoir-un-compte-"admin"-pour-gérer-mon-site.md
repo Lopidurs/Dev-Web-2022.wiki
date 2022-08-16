@@ -4,8 +4,9 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+L'administrateur du site doit pouvoir se connecter sur son compte "admin" afin de gérer les différents paramètres. Il pourra avoir accès à la liste des devis demandés, à la liste des cours proposés et la modifier.
 
+Une page de connexion commune aux utilisateurs clients et à l'administrateur est disponible. Les champs de connexion sont ceux de l'adresse email et du mot de passe. Une fois connecté, il est redirigé vers la page principale du site.
 
 # Critères d'acceptation
 
@@ -13,13 +14,10 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+* L'administrateur clique sur le bouton "se connecter" et est redirigé vers la page de connexion. Il entre alors ses identifiants et se connecte au compte "admin".
+* Il n'y a qu'un seul compte administrateur.
+* L'adresse mail et le mot de passe sont vérifiés.
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
 
 ## Validations génériques
 
@@ -49,7 +47,7 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+La base de données doit être implémentée, ainsi que la page de connexion, frontend et backend.
 
 ## Utilisation de l'API
 
@@ -61,7 +59,7 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Lecture de la database, pour vérifier les identifiants de l'admin. Les colonnes "email" et "password" sont celles qui sont lues.
 
 # Découpage en tâches
 
