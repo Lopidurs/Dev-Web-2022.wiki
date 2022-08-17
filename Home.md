@@ -23,7 +23,7 @@ Site de présentation d'une couturière. Permet de faciliter la demande de devis
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://relaxed-sprinkles-1eec67.netlify.app/)
 
 
 
