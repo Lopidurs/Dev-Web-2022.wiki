@@ -38,11 +38,12 @@ Aucun refactoring profond ou de changement de technologies n'a été effectuer c
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## Bilan Igor Vandervelden
 
 [Lien vers la description de l'US implémentée]
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+Le système de connexion était plus simple au début: on récupérait simplement les informations de la personne et on les stockaient dans le local storage. Mais quand il a fallu faire la page admin avec les rôles on s'est rendu compte que cela allait posé des problèmes de sécurité. Alors après s'être renseigner sur les différentes possibilités nous avons décidé de stocké des tokens de connexions dans le local storage. Ce qui est un bon compromit entre la simplicité de notre système de base et l'utilisation de cookies qui est plus complexe.
+
 
 ## Bilan [nom étud. 2]
 
