@@ -6,7 +6,6 @@ Nom | Pseudo Github | US décrite | US implémentée
 --- | ------------- | ---------- | -------------- 
 Nathan Sancke | Lopidurs | [Lien US] | [Lien US] 
 Igor Vandervelden | [pseudo] | [Lien US] | [Lien US] 
-Grégory Falla | [pseudo] | [Lien US] | [Lien US] 
 Oscar Misson | [pseudo] | [Lien US] | [Lien US] 
 
 
