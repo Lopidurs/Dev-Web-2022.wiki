@@ -1,8 +1,8 @@
 # Description, intérêt et objectif
 
-L'administrateur du site doit pouvoir se connecter sur son compte "admin" afin de gérer les différents paramètres. Il pourra avoir accès à la liste des devis demandés, à la liste des cours proposés et la modifier.
+L'administrateur du site doit pouvoir se connecter sur son compte "admin" afin de gérer les différents paramètres. Il pourra avoir accès à un onglet de création de cours, à la liste des cours proposés, à la liste des devis demandés et à la liste des clients.
 
-Une page de connexion commune aux utilisateurs clients et à l'administrateur est disponible. Les champs de connexion sont ceux de l'adresse email et du mot de passe. Une fois connecté, il est redirigé vers la page principale du site.
+Une page de connexion commune aux utilisateurs clients et à l'administrateur est disponible. Les champs de connexion sont ceux de l'adresse email et du mot de passe. Une fois connecté, il est redirigé vers la page d'administration.
 
 # Critères d'acceptation
 
@@ -61,7 +61,9 @@ Lecture de la database, pour vérifier les identifiants de l'admin. Les colonnes
 # Découpage en tâches
 
 - Créer de la page de connexion.
+- Créer la page admin.
 - Lier la page de connexion au lien de l'en-tête pour qu'elle soit accessible.
+- Lier la page admin au reste du site.
 - Création du compte "admin" dans la database.
 
 + Estimation du temps de réalisation
