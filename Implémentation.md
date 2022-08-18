@@ -51,8 +51,7 @@ Au début ne sachant pas trop comment nous y prendre nous avons regarder du côt
 
 ## Bilan Nathan Sancke
 
-[Lien vers la description de l'US implémentée]
-
+Le premier problème à été d'apprendre à faire du responsive: le but était de disposé les éléments du formulaire dans un certain ordres quand il y avait "la place" et de changer l'ordre quand on était sur mobile. Après cela la partie sur le backend c'est plutôt bien dérouler jusqu'à ce qu'il faille gérer les images. Après quelques recherche nous avons comprit qu'il était plus facile de stocké les images dans le back et de n'enregistrer que l'url de l'image dans la db. Malheureusement nous ne sommes jamais parvenu à stocker les images.
 
 
 
