@@ -8,10 +8,9 @@ Une page de connexion commune aux utilisateurs clients et à l'administrateur es
 
 ## Validations fonctionnelles spécifiques à la US
 
-* L'administrateur clique sur le bouton "se connecter" et est redirigé vers la page de connexion. Il entre alors ses identifiants et se connecte au compte "admin".
-* Il n'y a qu'un seul compte administrateur.
-* L'adresse mail et le mot de passe sont vérifiés.
-* Les autorisations de l'administrateur sont plus élevées que les clients.
+* Etant donné qu'il n'y a qu'un seul administrateur, le compte doit être unique.
+* Etant donné que je dois me connecter, une adresse email et un mot de passe me sont demandés et sont vérifiés.
+* Etant donné que je suis administrateur, j'ai des droits plus élevés que les clients.
 
 
 ## Validations génériques
@@ -49,7 +48,7 @@ L'administrateur sera alors redirigé vers la page de connexion où il devra ent
 
 ## Prérequis
 
-La base de données doit être implémentée avec la table où les comptes sont enregistrés, ainsi que la page de connexion.
+La base de données doit être implémentée avec la table où les comptes sont enregistrés.
 
 ## Utilisation de l'API
 
@@ -65,6 +64,8 @@ Lecture de la database, pour vérifier les identifiants de l'admin. Les colonnes
 
 # Découpage en tâches
 
+- Créer de la page de connexion.
+- Lier la page de connexion au lien de l'en-tête pour qu'elle soit accessible.
 - Création du compte "admin" dans la database.
 
 + Estimation du temps de réalisation
