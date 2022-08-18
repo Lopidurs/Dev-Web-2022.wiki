@@ -6,7 +6,7 @@ Pour nous assurer de la qualité du code nous avons utilisé Eslint et ses règl
 ## Conventions
 
 - Les espaces se mettent après les ,
-- Avec un opérateur on mets un espace avant et après ce derniers
+- Avec un opérateur on mets un espace avant et après ce dernier
 - Les fonction s'écrivent en CamelCase et suivent ce model: function maFonction() {
 
 
