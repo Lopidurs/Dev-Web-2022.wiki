@@ -1,13 +1,30 @@
 # Qualité du code
 
-Nous avons mit en place Eslint et prettier.
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+Pour nous assurer de la qualité du code nous avons utilisé Eslint et ses règles par défault qui viennent de base lorsqu'on crée une application grâce à creat-react-app. Pour garder une cohérence visuel nous avons décider d'utiliser prettier.
+
 
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
 
-[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+### Sprint 1:  
+- création de la page d'acceuil
+- création du header
+- création du footer 
+
+### sprint 2:  
+- création de la navigation
+- création de la page confection et de son formulaire
+- création de la page à propos
+- création de la page de connexion
+- création de la page de inscription
+
+### sprint 3:  
+- initialisation du backend et des modèles
+- implémentation de la connexion et de l'inscription
+- création de la page admin
+- création de la page cours
+
 
 ## Historique de conception
 
