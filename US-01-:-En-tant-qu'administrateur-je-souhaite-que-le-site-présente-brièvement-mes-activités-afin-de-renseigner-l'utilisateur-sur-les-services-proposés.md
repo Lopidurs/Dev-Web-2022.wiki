@@ -68,8 +68,11 @@ La DB n'est pas utilisés.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
+- Créer l'en-tête et le pied de page du site avec les informations de base.
+- Créer la page d'accueil.
+- Ajouter les liens pour revenir à la page d'accueil dans l'en-tête.
+- Créer la page "a propos" et y implémenter la carte google maps.
+- Relier la page d'accueil à la page "a propos".
 ... 
 
 + Estimation du temps de réalisation
