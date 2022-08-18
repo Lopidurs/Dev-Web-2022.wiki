@@ -28,11 +28,13 @@ Pour nous assurer de la qualité du code nous avons utilisé Eslint et ses règl
 
 ## Historique de conception
 
-[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
+Aucun refactoring profond ou de changement de technologies n'a été effectuer car nous avions une idée assez claire de se que nous voulions faire et de comment le faire. De plus nous utilisions des technologies assez "classique" ayant déjà fait leur preuves et avec une documentation riche se qui nous à permis de facilement résoudre les problèmes mineurs.
 
 ## Bugs résiduels / dette technique
 
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+### éléments à améliorer/manquants:  
+- Nous n'avons pas réussi à implémenter l'upload d'images
+- La page admin manque de peaufinage tant au niveau esthétique qu'au niveau du "quality of life"
 
 # Bilan des implémentations individuelles d'US
 
