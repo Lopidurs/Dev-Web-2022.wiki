@@ -6,8 +6,6 @@ Cela permet au propriétaire du site de voir ses possibles commandes ainsi que l
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
-
 ## Validations fonctionnelles spécifiques à la US
 
 * Lorsque l'administrateur clique sur l'onglet de gestion des devis, celui-ci est redirigé vers la page des devis.
@@ -29,7 +27,8 @@ Cela permet au propriétaire du site de voir ses possibles commandes ainsi que l
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+L'administrateur du site doit se connecter à son compte via le bouton "se connecter" dans l'en-tête du site. Il sera redirigé vers la page de connexion et devra y entrer ses identifiants. Une fois connecté il sera redirigé vers sa page d'administration avec les 4 onglets : Création de cours, Liste des cours, Liste des devis et Liste des clients.
+En cliquant sur "Liste des devis", il aura alors la liste des devis affichée.
 
 ## Maquettes
 
