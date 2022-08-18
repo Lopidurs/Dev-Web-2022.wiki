@@ -1,6 +1,13 @@
 # Qualité du code
 
+## Outils
 Pour nous assurer de la qualité du code nous avons utilisé Eslint et ses règles par défault qui viennent de base lorsqu'on crée une application grâce à creat-react-app. Pour garder une cohérence visuel nous avons décider d'utiliser prettier.
+
+## Conventions
+
+- Les espaces se mettent après les ,
+- Avec un opérateur on mets un espace avant et après ce derniers
+- Les fonction s'écrivent en CamelCase et suivent ce model: function maFonction() {
 
 
 # Bilan global de la réalisation
