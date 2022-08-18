@@ -1,7 +1,9 @@
 # Description, intérêt et objectif
 
 Le site doit contenir les informations de base des services proposés par l'administrateur afin d'informer les potentiels clients.
-Cette page contient du texte ainsi que des images promotionnelles.
+Un partie des informations se trouvent sur la page de garde du site avec un lien vers des devis en ligne et un autre vers les cours proposés.
+Le reste des informations est accessible via l'onglet "à propos". Cette page contient du texte de présentation, l'emplacement précis, donné grâce à une carte google maps ainsi que des images promotionnelles.
+De plus, sur chaque page du site se trouve un bas de page avec les coordonnées téléphoniques et email et des liens vers les pages instagram, facebook et youtube.
 
 Ces informations sont l'objectif premier du site afin de donner de la visibilité à l'activité.
 
@@ -10,7 +12,11 @@ Ces informations sont l'objectif premier du site afin de donner de la visibilit�
 
 ## Validations fonctionnelles spécifiques à la US
 
+* L'en-tête et le bas de page du site doivent contenir le lien vers la page "a propos" et les coordonnées.
 * La page "home" du site doit être fonctionnelle et présenter les informations nécessaires pour l'activité.
+* La page "a propos" doit être complète : 
+  * Une description de l'activité doit être présente. 
+  * La carte google maps doit être implémentée et diriger vers la bonne adresse.
 
 ## Validations génériques
 
@@ -30,17 +36,23 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+Depuis la page "accueil" du site, il faut cliquer sur le lien "a propos" qui se situe dans la barre de navigation. Le client sera alors redirigé vers la page avec les informations pratiques.
+Pour retourner sur la page d'accueil, le client peut cliquer sur le logo de l'entreprise ou bien sur l'onglet "accueil".
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Toutes les pages du site sont configurées avec cet en-tête et ce pied de page. L'onglet "a propos" est accessible via l'en-tête.
+<img width="576" alt="base site" src="https://user-images.githubusercontent.com/75579209/185349679-c1b0172f-ec98-43c3-9714-1573bfc2c23b.png">
+
+* Page "a propos" avec les informations sur l'activité ainsi que sont emplacement.
+<img width="576" alt="apropos" src="https://user-images.githubusercontent.com/75579209/185350251-d0ad64cd-c32c-4e8e-85df-6bd5cd8f2a91.png">
 
 # Dépendances techniques
 
 ## Prérequis
 
-Rien n'est prérequis, cette page est la page principale du site ("index").
+La page "accueil" du site doit être fonctionnelle, ainsi que le lien de retour à la page d'accueil.
 
 ## Utilisation de l'API
 
