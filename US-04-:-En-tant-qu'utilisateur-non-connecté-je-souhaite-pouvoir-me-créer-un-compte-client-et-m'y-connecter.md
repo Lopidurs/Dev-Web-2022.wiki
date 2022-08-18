@@ -1,10 +1,13 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Un utilisateur non connecté du site doit pouvoir se créer un compte client afin de pouvoir demander un devis ou s'inscrire à un cours. Une page d'inscription est accessible depuis toute page du site. Elle demande de remplir un formulaire avec les informations suivantes : 
+- Nom
+- Prénom
+- E-mail
+- Numéro de téléphone
+- Mot de passe
+- Vérification du mot de passe
+Une fois le formulaire rempli, l'utilisateur peut cliquer sur le bouton s'inscrire et avoir accès à son compte.
 
 
 # Critères d'acceptation
@@ -13,13 +16,11 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* La page de connexion est accessible via l'en-tête depuis tout le site.
+* Lorsque l'utilisateur remplis les champs d'inscription, son compte est créé et il y a accès avec son adresse mail et son mot de passe.
+* Les champs "mot de passe" et "vérification du mot de passe" sont comparés pour vérifier qu'ils sont identiques.
+* Lorsque l'utilisateur clique sur le bouton d'inscription et qu'il a oublié de remplir un champ, son formulaire n'est pas envoyé.
+* Lorsque l'utilisateur veut se créer un compte à partir d'une adresse mail déjà encodée dans la base de donnée, celui-ci est refusé.
 
 ## Validations génériques
 
@@ -39,17 +40,22 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Le bouton d'inscription est accessible depuis toutes les pages dans l'en-tête du site pour l'utilisateur non connecté. L'utilisateur est alors redirigé vers la page d'inscription avec le formulaire à remplir.
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* En-tête et bas de page communs à toutes les pages du site. Le bouton "s'inscrire" se trouve en haut à droite et est accessible depuis tout le site.
+<img width="576" alt="base site" src="https://user-images.githubusercontent.com/75579209/185354175-aecc8f71-2527-4906-91ba-0cd5844b2826.png">
+
+* Page d'inscription avec le formulaire.
+<img width="576" alt="inscription" src="https://user-images.githubusercontent.com/75579209/185369379-3f704aaa-1ccb-47db-bc95-d975a235a205.png">
+
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+La page d'accueil du site doit être mise en place avec l'en-tête comprenant les boutons de navigation. La base de données doit être créée et reliée au site.
 
 ## Utilisation de l'API
 
@@ -61,13 +67,15 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La base de données est utilisée en lecture et en écriture. 
+* Lecture : dans la table users, la colonne mail est lue pour vérifier que l'adresse mail à ajouter n'est pas encore présente.
+* Ecriture : dans la table users, si l'adresse mail est nouvelle, un nouveau compte est créé. Un user_id est donné pour ce compte et les champs last_name, first_name, password, email et phone sont remplis avec les informations récupérées du formulaire. 
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Créer la page de connexion avec le formulaire
+- Relier la page au reste du site via les boutons d'en-tête
+- Faire les routes entre la db et le formulaire
 
 + Estimation du temps de réalisation
 
