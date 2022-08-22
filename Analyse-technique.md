@@ -35,15 +35,19 @@ Exemples de ce qu'il ne faut pas faire :
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : [Technologie choisie]
+# Base de données : MySQL
 
 1. Justification du choix 
 
+La base de données est faite en MySQL car c'est un gestionnaire de base de données relationnelles qui est populaire et facile d'accès. Il a une documentation qui est assez développée et son utilisation est intuitive et ressemble beaucoup au gestionnaire utilisé en première année.
+
 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+![image](https://user-images.githubusercontent.com/75579209/185960291-7b39aa58-20c2-490c-89e3-ef39f8cb5507.png)
 
+Les tables sont au nombre de 7, il y a une table pour les users, une pour les cours avec une qui fait la liaison et une pour les commandes avec une qui fait la liaison. Grâce aux tables agenda_users et commande_users on garantit l'atomicité des données.
+
+De plus il y a deux tables, galerie_site et galerie qui stockent les images du site. La galerie sert à garder toutes les images upload sur le server et galerie_site, celles qui sont affichées sur le site.
 
 # Frontend 
 
