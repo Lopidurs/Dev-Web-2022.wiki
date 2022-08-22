@@ -51,7 +51,7 @@ La page "accueil" du site doit être fonctionnelle, ainsi que le lien de retour 
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+* /propos
 
 ## Librairies
 
@@ -68,7 +68,6 @@ La DB n'est pas utilisés.
 - Ajouter les liens pour revenir à la page d'accueil dans l'en-tête.
 - Créer la page "a propos" et y implémenter la carte google maps.
 - Relier la page d'accueil à la page "a propos".
-... 
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation : 4h
 
