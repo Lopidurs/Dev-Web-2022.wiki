@@ -12,6 +12,7 @@ Cela permet à l'administrateur d'avoir des cours proposés chaque semaine avec 
 * Les cours sont tous affichés sur la page de cours
 * Un utilisateur non connecté ne peut pas s'inscrire à un cours.
 * L'inscription est enregistrée après validation.
+* Un fois que toutes les places sont prises, un utilisateur ne peut plus s'inscrire au cours.
 
 ## Validations génériques
 
@@ -27,17 +28,27 @@ Cela permet à l'administrateur d'avoir des cours proposés chaque semaine avec 
 
 ## Emplacement
 
-Pour l'utilisateur connecté, il faut aller sur la page de cours, accessible 
+Pour l'utilisateur connecté, il faut aller sur la page de cours, accessible depuis n'importe quelle page du site via l'en-tête de navigation et le bouton "cours". Une fois dessus, les cours sont affichés avec leurs informations : titre, date, heure de début et de fin, description et nombre de places restantes. Un bouton en dessous de ces informations est affiché pour s'inscrire s'il reste des places.
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Un utilisateur non connecté peut se connecter en cliquant sur le bouton dans l'en-tête en haut à droite 
+<img width="576" alt="base site" src="https://user-images.githubusercontent.com/75579209/185894586-2ea15403-0d93-4918-9eb0-5f0175aa7985.png">
+
+* Page de connexion où il entre ses identifiants
+<img width="576" alt="connexion" src="https://user-images.githubusercontent.com/75579209/185894645-5b56a320-019e-48ff-9a2e-7c9c3df7d1aa.png">
+
+* Page des cours accessible depuis tout le site via l'en-tête
+<img width="576" alt="cours" src="https://user-images.githubusercontent.com/75579209/185896533-f929ab3e-b882-4fe7-9f62-11e81dec372d.png">
+
+
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* La US06 doit être réalisée pour pouvoir créer un liste de cours
+* Les utilisateurs doivent pouvoir être créés.
 
 ## Utilisation de l'API
 
@@ -49,13 +60,13 @@ Pour l'utilisateur connecté, il faut aller sur la page de cours, accessible
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Lecture de la db sur la table des cours pour les afficher et écriture pour l'inscription aux cours sur la table de lien entre l'utilisateur et les cours. Cette table ne stocke que les id des users et des cours.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Création de la page des cours en frontend
+- Ajout de la page sur le reste du site
+- Liaison de la page avec la db et le backend
 
 + Estimation du temps de réalisation
 
