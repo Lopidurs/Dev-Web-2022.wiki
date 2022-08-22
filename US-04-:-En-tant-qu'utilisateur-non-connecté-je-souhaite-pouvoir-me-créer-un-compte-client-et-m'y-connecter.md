@@ -12,8 +12,6 @@ Une fois le formulaire rempli, l'utilisateur peut cliquer sur le bouton s'inscri
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
-
 ## Validations fonctionnelles spécifiques à la US
 
 * La page de connexion est accessible via l'en-tête depuis tout le site.
@@ -24,17 +22,12 @@ Une fois le formulaire rempli, l'utilisateur peut cliquer sur le bouton s'inscri
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
-
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
+* Le taux de couverture de test de la US est de min 50 %
 * Le client a testé lui-même la US et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
 
 
 # Apparence / Layout
@@ -59,7 +52,7 @@ La page d'accueil du site doit être mise en place avec l'en-tête comprenant le
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+* post /clients
 
 ## Librairies
 
@@ -77,5 +70,5 @@ La base de données est utilisée en lecture et en écriture.
 - Relier la page au reste du site via les boutons d'en-tête
 - Faire les routes entre la db et le formulaire
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation : 3h
 
