@@ -32,17 +32,32 @@ L'administrateur aura droit à une page de création de cours où il pourra entr
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+Cette page est réservée à l'administrateur du site, il doit tout d'abord se connecter via la page de connexion commune et entrer ses identifiants. Cette page est accessible en cliquant sur le bouton placé dans le coin supérieur droit du site : "se connecter". Ensuite, une fois sur la page de connexion, il y a le formulaire avec le champ adresse mail et le champ mot de passe à remplir et cliquer sur le bouton "se connecter" en dessous du formulaire.
+
+Une fois connecté, l'administrateur sera redirigé vers sa page d'administration avec les différents onglets qui lui sont réservés : création de cours, liste de cours, liste de devis, liste des clients.
+
+L'onglet de création de cours est le premier qui lui soit proposé. Il pourra alors créer son cours en remplissant le formulaire et valider en cliquant sur le bouton "créer le cours".
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Depuis n'importe quelle page du site il est possible d'accéder au bouton de connexion en haut à droite : 
+<img width="576" alt="base site" src="https://user-images.githubusercontent.com/75579209/185873697-dd376472-fc0a-4cc0-947a-e883b0fd65c6.png">
+
+* Page de connexion où il faut entrer ses identifiants : 
+<img width="576" alt="connexion" src="https://user-images.githubusercontent.com/75579209/185873805-d944e0c0-0ee2-4442-b6fc-3cb3fe5d470e.png">
+
+* Page réservée à l'administrateur avec la création du cours : 
+<img width="576" alt="créationCours" src="https://user-images.githubusercontent.com/75579209/185873890-b733da8b-d6e4-4cef-b7f9-5f9e18680cdf.png">
+
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* La système de compte et la connexion à ceux-ci doit être en place.
+* Un compte avec les droits administrateur doit être créé
+
 
 ## Utilisation de l'API
 
@@ -54,13 +69,15 @@ L'administrateur aura droit à une page de création de cours où il pourra entr
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La base de données est lues pour la connexion au compte administrateur, la page des users est lue avec la colonne d'adresse mail et de mot de passe et ensuite celle des droits accordés.
+
+Ensuite pour la création du cours, le cours est écrit dessus. Un id lui est attribué et les nom, date, heure de début et fin, description et nombre de places sont récupérés du formulaire de création de cours.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Création du frontend de la page avec le formulaire
+- Implémentation de la page dans le site
+- Création du backend et lier avec la base de données
 
 + Estimation du temps de réalisation
 
