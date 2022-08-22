@@ -1,10 +1,10 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
+* Administrateur : L'administrateur est le propriétaire de l'entreprise, elle est couturière et utilise son site pour promouvoir son activité, proposer des devis en ligne et des cours.
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur enregistré : Il peut s'inscrire à des cours et demander des devis.
 
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur : Il peut voir les cours proposés mais pas s'y inscrire et voir les services fourni par la couturière.
 
 # User Stories
 
