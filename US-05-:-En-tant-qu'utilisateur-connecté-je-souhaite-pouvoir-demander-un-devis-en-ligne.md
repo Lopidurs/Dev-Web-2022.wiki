@@ -70,7 +70,7 @@ La possibilité de faire des comptes client doit être implémenté.
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+* /confection
 
 ## Librairies
 
@@ -85,7 +85,8 @@ La table orders_users est aussi modifée, avec en écriture l'id du client et l'
 # Découpage en tâches
 
 - Création de la page "confection" avec le formulaire
-- 
+- Lier la page au reste du site
+- Créer le backend et le lier à la page
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation : 4h
 
