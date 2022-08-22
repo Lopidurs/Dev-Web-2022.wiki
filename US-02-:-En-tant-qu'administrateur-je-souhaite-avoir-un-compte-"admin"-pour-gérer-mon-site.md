@@ -48,7 +48,9 @@ La base de données doit être implémentée avec la table où les comptes sont 
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+* /connexion
+* get /clients/login
+* post /clients/verify
 
 ## Librairies
 
@@ -66,5 +68,5 @@ Lecture de la database, pour vérifier les identifiants de l'admin. Les colonnes
 - Lier la page admin au reste du site.
 - Création du compte "admin" dans la database.
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation : 4h
 
