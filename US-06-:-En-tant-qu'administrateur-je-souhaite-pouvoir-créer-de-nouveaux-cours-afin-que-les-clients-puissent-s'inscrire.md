@@ -61,7 +61,7 @@ L'onglet de création de cours est le premier qui lui soit proposé. Il pourra a
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+* post /lessons
 
 ## Librairies
 
@@ -79,5 +79,5 @@ Ensuite pour la création du cours, le cours est écrit dessus. Un id lui est at
 - Implémentation de la page dans le site
 - Création du backend et lier avec la base de données
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation : 3h
 
