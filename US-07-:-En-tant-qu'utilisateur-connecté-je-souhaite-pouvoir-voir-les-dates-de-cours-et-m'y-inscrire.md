@@ -52,7 +52,7 @@ Pour l'utilisateur connecté, il faut aller sur la page de cours, accessible dep
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+* post /lessons/ins/${props.data.id}
 
 ## Librairies
 
@@ -68,5 +68,5 @@ Lecture de la db sur la table des cours pour les afficher et écriture pour l'in
 - Ajout de la page sur le reste du site
 - Liaison de la page avec la db et le backend
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation : 4h
 
