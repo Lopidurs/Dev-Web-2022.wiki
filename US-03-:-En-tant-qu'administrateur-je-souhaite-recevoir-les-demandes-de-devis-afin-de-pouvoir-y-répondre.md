@@ -32,17 +32,24 @@ En cliquant sur "Liste des devis", il aura alors la liste des devis affichée.
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Page de connexion commune à tous les utilisateurs 
+<img width="576" alt="connexion" src="https://user-images.githubusercontent.com/75579209/185918313-5502de9d-1009-40ac-829a-aeb3a081fdc0.png">
+
+* Page de liste des devis pour l'administrateur 
+<img width="576" alt="devisListe" src="https://user-images.githubusercontent.com/75579209/185918361-7ecce1fd-fb10-434d-a2e6-87c55692eb6b.png">
+
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* Le compte administrateur doit être créé
+* La page de connexion doit être fonctionnelle
+
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+* get /commands
 
 ## Librairies
 
@@ -50,13 +57,14 @@ En cliquant sur "Liste des devis", il aura alors la liste des devis affichée.
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La db est lue pour afficher les devis des clients sur la page de l'administrateur.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Création du frontend de la page d'administration des devis
+- Lier la page au reste du site
+- Créer le backend et le lier
 
-+ Estimation du temps de réalisation
+
++ Estimation du temps de réalisation : 3h
 
