@@ -1,24 +1,33 @@
 # Architecture 
 ![image](https://user-images.githubusercontent.com/62069633/181957720-1812cb1c-d83f-436e-8ff5-66c59257eed3.png)
 
-React va, si besoin, discuter grâce à des POST et des GET avec Express JS qui fait le lien avec le backend: NodeJS. Ensuite Node ira récupérer, si besoin, des infos dans la base de donné et les renverra avec les autres infos qu'a besoin React.
+React va, si besoin, discuter grâce à des POST et des GET avec Express JS qui fait le lien avec le backend: NodeJS. Node ira ensuite récupérer, si besoin, des infos dans la base de donné et les renverra avec les autres infos qu'a besoin React.
 # Backend
 
-**[Technologie choisie]**
+**Express**
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+Dans un soucis de facilité et de cohérence du code nous avons décidé de réaliser une application Full-Stack JS. Les deux grands piliers des frameworks Backend JS sont Express et KOA.
+Les avantages de KOA:  
+- Flexible et personnalisable  
+- Intégration de middleware et services tiers facile  
+- Léger  
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+Les avantages d'Express:  
+- Minimaliste  
+- Très flexible  
+- Configuration considérer comme "standard" dans un environnement nodeJs  
+- Grande documentation  
+
+Nous avons choisi Express car sa grande documentation et sa popularité nous aiderons dans le développement de notre application. De plus notre application étant relativement simple les nouvelles technologies apporté par KOA ne nous serviront pas.  
 
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+├───config
+├───middleware
+├───models
+└───routes
 
 3. Diagramme de classes UML
 
@@ -27,13 +36,8 @@ Exemples de ce qu'il ne faut pas faire :
 
 4. Fonctionnement
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+Pour le backend nous nous sommes aider de Sequelize qui est un ORM JS pour (entre autre) MySQL. Lorsque la requête arrive nous la traitons dans la route et grâce aux fonctions fournit par Sequelize nous récupérons les informations de la DB et les renvoyons vers le backend
 
-# API
-
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
-
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
 # Base de données : MySQL
 
@@ -53,7 +57,11 @@ De plus il y a deux tables, galerie_site et galerie qui stockent les images du s
 
 ## 1. Justification du choix du framework JS
 
-Nous avons choisi *React* comme librairie/framework car il est simple d'utilisation, permet de facilement rajouter d'autres librairies si il y a besoins d'étoffé ses fonctionnalités et le framework sur lequel l'équipe avait le plus d'expérience.
+Les trois grands framework frontend sont Vue.js, React et angular.
+
+Avantages Angular:  
+
+Nous avons choisi *React* comme librairie/framework car il est simple d'utilisation, permet de facilement rajouter d'autres librairies si il y a besoins d'étoffé ses fonctionnalités et est le framework sur lequel l'équipe avait le plus d'expérience se qui réduira les "couts".
 
 ## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
